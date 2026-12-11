@@ -3,9 +3,7 @@
 중앙대학교 데이터분석학회 DArt-B 정규과정에서 수행한 7주간의 SQL 기초 학습 기록입니다.  
 BigQuery 환경에서 데이터 조회와 집계, 변환, JOIN을 실습하고 결과를 검증하는 방법을 정리했습니다.
 
-> 이 저장소는 프로젝트 결과물이 아닌 개인 학습 및 정규과제 아카이브입니다.
-
-## Learning Topics
+## 🎯 Learning Topics
 
 - BigQuery와 데이터베이스 기초
 - SELECT, FROM, WHERE를 활용한 데이터 조회
@@ -16,7 +14,7 @@ BigQuery 환경에서 데이터 조회와 집계, 변환, JOIN을 실습하고 �
 - CTE와 가독성 있는 쿼리 작성
 - 쿼리 결과 검증
 
-## Weekly Notes
+## ⏰ Weekly Notes
 
 | Week | Topic | Note |
 |---|---|---|
@@ -28,11 +26,7 @@ BigQuery 환경에서 데이터 조회와 집계, 변환, JOIN을 실습하고 �
 | 6 | JOIN을 활용한 테이블 결합 | [Week 6](./Week6.md) |
 | 7 | CTE, SQL 스타일 및 결과 검증 | [Week 7](./Week7.md) |
 
-## Repository Structure
+## 🔗 Repository Structure
 
 - `Week1.md`–`Week7.md`: 주차별 개념 정리와 BigQuery 실습
 - `images/`: 쿼리 실행 결과 및 학습 이미지
-
-## Note
-
-학습 과정에서 작성한 개인 정리 자료이며 원문 강의를 대체하지 않습니다.
